@@ -1,0 +1,1 @@
+// API endpointsconst API = {  baseUrl: "https://api.example.com/v1",  docsUrl: "http://docs.example.com/help",};function buildUserUrl(id) {  return `${API.baseUrl}/users/${id}`;} // Logging helperfunction logFetch(id) {  console.log("fetching // marker inside string", buildUserUrl(id));  return buildUserUrl(id);}
